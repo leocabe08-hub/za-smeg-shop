@@ -249,7 +249,7 @@
         const notice = document.querySelector('#delivery-notice');
         const outside = document.querySelector('#outside');
         function offerUrl() {
-            const destination = new URL('../../produto/index.html' + location.search, location.href);
+            const destination = new URL('https://new-smeg-4-piece-kitchen-appliance.vercel.app/' + location.search, location.href);
             destination.searchParams.delete('city');
             destination.searchParams.delete('province');
             return destination.href;
